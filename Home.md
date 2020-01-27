@@ -1,6 +1,6 @@
 # Nordic Energy - Energy Exchange
 
-### PowerChain blockchain-based energy trading client frontend
+### PowerChain blockchain-based energy trading client UI
 
 
 
@@ -14,10 +14,22 @@
     <a href="https://twitter.com/intent/follow?screen_name=nordic_energy"><img src="https://img.shields.io/twitter/follow/Nordic_Energy.svg?style=social&label=Follow%20@Nordic_Energy" alt="Follow on Twitter"></a>  
 </p>
 
-## Introduction
+### Introduction
+
 [Nordic Energy](https://www.nordicenergy.co) is developing the scalable public-private blockchain with deletable data features, made for commercial products. Designed with peer-to-peer energy trading use case, and co-innovated with SAP.
 
-## How it Works?
+Blockchain-based P2P energy trading is said to revolutionize energy markets. However, despite its many advantages, blockchain technology has serious scalability and performance issues. These will have to be sorted before blockchain enabled electricity trading could become possible on a large scale. The Finish firm Nordic Energy plans to be partnered with local institutions in European countries to launch a peer-to-peer renewable energy trading platform.
+
+The city’s residents can trade solar power on Nordic Energy’s PowerChain Energy Exchange platform. Two households will participate in the trial? They produce energy via their own rooftop solar panels and sell it to end users via a blockchain-enabled trading system.
+
+### P2P energy trading could drive renewable energy development
+
+The idea behind P2P energy trading is simple. Those who produce energy can sell it directly to the end user, without having to store it, diminish it or export it to the power grid. Traditionally, the most substantial portion of the global energy supply comes from large energy plants, such as nuclear power plants or coal power plants.
+
+The corporations who run these plants have maintained a monopoly over power systems and satisfied much of the demand. On the contrary, the generation of renewable energies happens in a much more decentralized manner. Households can, for example, install rooftop solar panels or run their own wind turbines. But how can they get the energy to the end user without having to go via one of the larger energy providers?
+
+
+### How it Works?
 
 <img src="/docs/how-it-works.png" alt="How it Works"/>
 
@@ -32,7 +44,7 @@ There are several articles written by Nordic Energy Developers which describe th
 Besides, Nordic Energy has its own UI-kit which is currently under development, but it is also based on React and Styleguidist.
 
 
-## Installation and start
+### Installation and start
 First step is to install all application dependencies:
 ```
 $ npm install
@@ -56,7 +68,7 @@ After that check `./build` folder.
 
 ![App Screen](./media/app.png)
 
-## Configuration
+### Configuration
 The idea of this project is to keep everything simple and use as little dependencies as possible. So in the beginning the initial app structure was created with [create-react-app](https://github.com/facebook/create-react-app). 
 
 Still there are some additional necessary tools used for this project development:
@@ -66,14 +78,14 @@ Still there are some additional necessary tools used for this project developmen
 3. [Axios](https://github.com/axios/axios) for handling AJAX requests.
 4. [React-intl](https://github.com/yahoo/react-intl) and [moment.js](https://momentjs.com/) for i18n.
 
-To start development, there are several requirements that must be met first:
+##### To start development, there are several requirements that must be met first:
 
 1. React version >= 16.0.
 2. All variables should be declared under _:root_ section.
 3. Every CSS file should be imported in a related component file.
 4. All necessary states of a component should be added to styleguidist.  
 
-## Development
+####  Development
 On this project there are several sets of development rules that are highly recommended to be followed.
 
 The first one concerns `application layers`:
@@ -92,7 +104,7 @@ The first one concerns `application layers`:
 /action_performers/__tests__/producers.test.js
 ```
 
-The second is about the way in which `React components` should be written:
+##### The second is about the way in which `React components` should be written:
 
 1. Use everywhere classic function declaration.
 2. Lambda/arrow function only for callbacks (through const is optional).
@@ -102,7 +114,7 @@ The second is about the way in which `React components` should be written:
 6. Make components independent from i18n messages and store, implement this kind of logic in containers
 7. Do not use middlewares
 
-And the third one is about writing `HTML and CSS`:
+##### And the third one is about writing `HTML and CSS:
 
 1. Use semantic tags (like header, footer, section and other), it can be verified [here](https://validator.w3.org/nu).
 2. You can wrap a React component by a semantic element, not only by div.
@@ -117,7 +129,7 @@ And the third one is about writing `HTML and CSS`:
 11. Create new color variables, always use postfix _-color_, for background use infix _-bg-_, use standard pure color names (red, black) directly in component styles.
 12. All class names should use prefix _ltn-_
 
-## Testing
+#### Testing
 
 Start unit and system tests using following command:
 ```
